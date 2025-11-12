@@ -1,0 +1,25 @@
+/* *, body, html{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+} */
+ h1 {
+    color: chartreuse;
+ }
+ h2 {
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+
+}
+h1
+{
+    color:yellowgreen;
+}
+::backdrop{
+    color: rgb(211, 169, 0);
+
+}
+ body {
+   
+ }
+ 

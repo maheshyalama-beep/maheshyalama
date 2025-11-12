@@ -1,0 +1,30 @@
+.parent {
+    background-color: rgb(52,42,42);
+    padding: 10px;
+    font-size: 100px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid: row 100px 100px 100px;
+    gap: 10px;
+    justify-content: center;
+}
+.class1{
+    background-color: rgb(39, 225, 18);
+grid-column-start: 1;
+grid-column-end: 3;
+}
+
+.class2{
+    background-color: rgb(179, 250, 144);
+ 
+    grid-row: span 2;
+
+  
+}
+.class3{
+    background-color: rgb(255, 201, 6);
+   
+}
+.class4{
+    background-color: rgb(220, 50, 7);
+}

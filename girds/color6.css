@@ -1,0 +1,81 @@
+.parent {
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    font-size: 60px;
+    display:grid;
+    grid-template-columns: 200px 200px 200px 200px  ;
+grid-template-rows: 100px 100px 100px 100px 100px;
+    gap: 20px;
+    border-radius: 20px;
+    justify-content: space-evenly;
+
+
+}
+.class1{
+    background-color: rgb(21, 211, 0);
+ 
+grid-column: span 2;
+ 
+}
+.class2{
+    background-color: rgb(54, 0, 62);
+grid-column-start: 3;
+grid-column-end: 4;
+  
+}
+.class3{
+    background-color: rgb(255, 201, 6);
+ 
+}
+.class4{
+    background-color: rgb(220, 50, 7);
+grid-column-start: 1;
+grid-column-end: 2;
+}
+
+.class5{
+    background-color: rgb(22, 42, 144);
+grid-column-start: 2;
+grid-column-end: 3;
+}
+.class6{
+    background-color: rgb(6, 71, 0);
+   grid-column-start: 3;
+grid-column-end: 4;
+}
+
+.class7{
+    background-color: rgb(240, 75, 10);
+    grid-column-start: 1;
+grid-column-end: 3;
+grid-row-start: 3;
+grid-row-end: 5;
+}
+.class8{
+    background-color: rgb(181, 220, 7);
+     grid-column-start: 3;
+grid-column-end: 4;
+}
+.class9{
+    background-color: rgb(224, 9, 170);
+  grid-column-start: 4;
+grid-column-end: 5;
+}
+
+.class10{
+    background-color: rgb(66, 0, 1);
+    grid-column-start: 3;
+grid-column-end:4;
+}
+
+.class11{
+    background-color: rgb(89, 205, 112);
+    grid-column-start: 1;
+grid-column-end: 4;
+ 
+}
+.class12{
+    background-color: rgb(11, 49, 238);
+grid-column-start: 4;
+grid-column-end: 5;
+}

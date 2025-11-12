@@ -1,0 +1,48 @@
+.parent {
+    background-color: rgb(52,42,42);
+    padding: 10px;
+    font-size: 50px;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+ grid-template-rows:100px 100px 50px ;
+   
+    gap: 10px;
+    justify-content: center;
+
+}
+.class1{
+    background-color: rgb(39, 225, 18);
+grid-column-start: 1;
+grid-column-end: 2;
+}
+
+.class2{
+    background-color: rgb(179, 25, 14);
+ grid-column-start: 3;
+grid-column-end: 4;
+    
+
+  
+}
+.class3{
+    background-color: rgb(255, 201, 6);
+    grid-column-start:1 ;
+grid-column-end: 2;
+}
+   
+
+.class4{
+    background-color: rgb(220, 50, 7);
+        grid-column-start: 2;
+grid-column-end: 4;
+}
+
+.class5{
+    background-color: rgb(10, 165, 173);
+        grid-column-start: 1;
+grid-column-end: 4;
+
+
+}
+
+
